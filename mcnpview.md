@@ -9,3 +9,5 @@ To open the same view next time, specify the `zoom` file name as the second argu
 One can also temporarily specify additional plot requests, e.g.: `mcnpview /path/to/input/deck zoom orig 100 200 300 ex 400`.
 
 It is of course possible to rename the zoom file (ceated by the `zoom` script) in order to use several pre-defined views.
+
+If you have the `ps2pdf` tool installed then the saved PostScript files will be automatically converted into PDF format.
