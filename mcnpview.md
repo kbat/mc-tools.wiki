@@ -19,6 +19,6 @@ One can also temporarily specify additional plot requests, e.g.
 
 It is of course possible to rename the zoom file (ceated by the `zoom` script) in order to use several pre-defined views.
 
-If you have the `ps2pdf` tool installed then the saved PostScript file will be automatically converted into PDF format.
+The `mcplot` viewer allows to export the view into the PostScript format by executing the `file` command. When `mcplot` is called by ```mcnpview``` the PostScript file will be converted into PDF if the `ps2pdf` tool is installed.
 
 `mcnpview` assumes your MCNP binary is called `mcnp6`, but there is also the `mcnpxview` script which uses `mcnpx`.
