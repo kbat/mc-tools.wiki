@@ -10,4 +10,7 @@ This should produce the `exfixed.root` file with TH2 and TH3 histograms for the 
 You can plot and analyse them with standard ROOT tools.
 [This script](https://github.com/kbat/mc-tools/blob/master/mctools/fluka/examples/exfixed.C) shows some examples how to plot these histograms.
 
+If you run multiple input files with different random seeds, `fluka2root` can average over all data by specifying the corresponding input files in the argument list:
+> fluka2root files*.inp
+
 The `fluka2root` script does not support the free format FLUKA input. 
