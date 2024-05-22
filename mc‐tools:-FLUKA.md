@@ -1,12 +1,12 @@
-This section describes how to use the FLUKA-related tools. We will use `$FLUPRO/exfixed.inp` as the input file example.
+This section describes how to use the FLUKA-related tools.
 
-Copy it in an empty folder and run:
+Copy `$FLUPRO/exfixed.inp` into an empty folder and run:
 > $FLUTIL/rfluka -N0 -M5 exfixed.inp
 
-As expected, it will produce output files from 5 runs with different seeds. We can use the `fluka2root` script which will run the standard FLUKA utilities to merge the data files from different runs and then it will convert results into a single ROOT file:
+As expected, this generates output files from 5 runs with different random seeds. We can use the `fluka2root` script to convert them into a ROOT file. First, `fluka2root` will call the standard FLUKA utilities to merge the data files, and then it will convert the merged files into a single ROOT file:
 > fluka2root exfixed.inp
 
-This produces the `exfixed.root` file with TH2 and TH3 histograms for the USRBIN, USRBDX and USRTRACK estimators:
+This produces the `exfixed.root` file with TH2 and TH3 histograms for the USRBIN, USRBDX and USRTRACK estimators defined in `exfixed.inp`:
 ```
 KEY: TH3F     piFluBin;1      PIONS#pm`
 KEY: TH3F     Edeposit;1      ENERGY`
