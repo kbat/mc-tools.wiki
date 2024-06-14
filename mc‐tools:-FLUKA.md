@@ -6,8 +6,9 @@ Copy `$FLUPRO/exfixed.inp` into an empty folder and run:
 As expected, this generates output files from 5 run cycles. We can use the `fluka2root` script to call the standard FLUKA tools to average results and then convert them into a single ROOT file:
 > fluka2root exfixed.inp
 
-This produces the `exfixed.root` file with TH2 and TH3 histograms for the USRBIN, USRBDX and USRTRACK estimators defined in `exfixed.inp`:
+This produces the `exfixed.root` file with TH1, TH2 and TH3 histograms for the USRBIN, USRBDX and USRTRACK estimators defined in `exfixed.inp`:
 ```
+lsroot exfixed.root
 KEY: TH3F     piFluBin;1      PIONS#pm
 KEY: TH3F     Edeposit;1      ENERGY
 KEY: TH2F     piFluenUD;1     PIONS#pm fluence #diamond reg 3 #rightarrow 4 #diamond 400 cm^{2}
