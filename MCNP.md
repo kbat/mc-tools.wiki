@@ -1,3 +1,5 @@
+## mcnpview
+
 When developing an MCNP geometry, a user needs to open the same geometric view in the `mcplot` viewer multiple times. It can be time consuming to enter the plot requests (such as origin, extend and basis) every time, so they can be read from a text file specified with the `com` argument:
 > mcnp i=inp com=filename
 
