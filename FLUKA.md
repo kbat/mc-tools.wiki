@@ -33,3 +33,4 @@ Internally, `fluka2root` runs the following convertes which can (but should not)
 RESNUCLEI results into a TH2F histogram and TGraphError + see the comments for ```usbsuw2root``` above. Known bug: isomer data might be not saved into the ROOT file.
 * [ustsuw2root](https://github.com/kbat/mc-tools/blob/master/mctools/fluka/ustsuw2root.py) script to convert the USRTRACK and USRCOLL results into a TH1F histogram. + see the comments for ```usbsuw2root``` above.
 * [eventdat2root](https://github.com/kbat/mc-tools/blob/master/mctools/fluka/eventdat2root.py) script to convert the EVENTDAT results into a TTree object.
+* [detsuw2root](https://github.com/kbat/mc-tools/blob/master/mctools/fluka/detsuw2root.py) script to convert DETECT output into TH1F histogram.
