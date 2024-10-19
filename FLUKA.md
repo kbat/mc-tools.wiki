@@ -19,12 +19,12 @@ KEY: TH1F     piFluenD;1      PIONS#pm #diamond reg 4 #diamond 1000 cm^{3} #diam
 ```
 
 The histograms can be plotted and analysed with standard ROOT tools. For example, 
-[this script](https://github.com/kbat/mc-tools/blob/master/mctools/fluka/examples/exfixed.C) shows some examples how to plot these histograms. Note that it creates a PDF file with several pages of the plots.
+[this script](https://github.com/kbat/mc-tools/blob/master/mctools/fluka/examples/exfixed.C) demonstrates how to plot these histograms. Note that it creates a PDF file with multiple pages of plots.
 
-If you run multiple input files with different random seeds, `fluka2root` can average over all data by specifying the corresponding input files in the argument list:
+If you run several input files with different random seeds, `fluka2root` can average over all data by specifying the corresponding input files in the argument list:
 > fluka2root files*.inp
 
-The free format FLUKA input is not supported.
+Note that the free format FLUKA input is not supported.
 
 Internally, `fluka2root` runs the following convertes which can (but should not) be called individually:
 * [usbsuw2root](https://github.com/kbat/mc-tools/blob/master/mctools/fluka/usbsuw2root.py) script to convert the USRBIN results into a TH3F histogram. Note that this tool does not directly convert the files produced by the USRBIN card, but these files must first be averaged by the $FLUPRO/flutil/usbsuw program. The resulting averaged file can be converted into ROOT by ```usbsuw2root```. The $FLUPRO/flutil/usbsuw call is done automatically if the [fluka2root](https://github.com/kbat/mc-tools/blob/master/mctools/fluka/fluka2root.py) general converter is used.
