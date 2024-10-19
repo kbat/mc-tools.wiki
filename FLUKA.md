@@ -27,7 +27,7 @@ If you run several input files with different random seeds, `fluka2root` can ave
 Note that the free format FLUKA input is not supported.
 
 Internally, `fluka2root` runs the following convertes, which can technically be called individually, though it's not recommended:
-* [usbsuw2root](https://github.com/kbat/mc-tools/blob/master/mctools/fluka/usbsuw2root.py): converts the USRBIN results into a TH3F histogram. Note that this tool does not directly convert the files produced by the USRBIN card. These files must first be averaged using $FLUPRO/flutil/usbsuw.
+* [usbsuw2root](https://github.com/kbat/mc-tools/blob/master/mctools/fluka/usbsuw2root.py): converts the USRBIN results averaged by `$FLUPRO/flutil/usbsuw` into a TH3F histogram.
 * [usxsuw2root](https://github.com/kbat/mc-tools/blob/master/mctools/fluka/usxsuw2root.py): converts USRBDX results into a TH2F histogram. (See the notes for `usbsuw2root` above.)
 * [usrsuw2root](https://github.com/kbat/mc-tools/blob/master/mctools/fluka/usrsuw2root.py): converts RESNUCLEI results into a TH2F histogram and TGraphError. (See the notes for `usbsuw2root` above.) Known bug: isomer data might not be saved in the ROOT file.
 * [ustsuw2root](https://github.com/kbat/mc-tools/blob/master/mctools/fluka/ustsuw2root.py): converts USRTRACK and USRCOLL results into a TH1F histogram. (Again, see the notes for usbsuw2root.)
