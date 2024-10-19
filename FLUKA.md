@@ -27,9 +27,9 @@ If you run several input files with different random seeds, `fluka2root` can ave
 Note that the free format FLUKA input is not supported.
 
 Internally, `fluka2root` runs the following convertes, which can technically be called individually, though it's not recommended:
-* [usbsuw2root](https://github.com/kbat/mc-tools/blob/master/mctools/fluka/usbsuw2root.py): converts the USRBIN results averaged by `$FLUPRO/flutil/usbsuw` into a TH3F histogram.
-* [usxsuw2root](https://github.com/kbat/mc-tools/blob/master/mctools/fluka/usxsuw2root.py): converts USRBDX results into a TH2F histogram. (See the notes for `usbsuw2root` above.)
-* [usrsuw2root](https://github.com/kbat/mc-tools/blob/master/mctools/fluka/usrsuw2root.py): converts RESNUCLEI results into a TH2F histogram and TGraphError. (See the notes for `usbsuw2root` above.) Known bug: isomer data might not be saved in the ROOT file.
-* [ustsuw2root](https://github.com/kbat/mc-tools/blob/master/mctools/fluka/ustsuw2root.py): converts USRTRACK and USRCOLL results into a TH1F histogram. (Again, see the notes for usbsuw2root.)
+* [usbsuw2root](https://github.com/kbat/mc-tools/blob/master/mctools/fluka/usbsuw2root.py): converts the USRBIN results, averaged by `$FLUPRO/flutil/usbsuw`, into a TH3F histogram.
+* [usxsuw2root](https://github.com/kbat/mc-tools/blob/master/mctools/fluka/usxsuw2root.py): converts USRBDX results, averaged by `$FLUPRO/flutil/usxsuw`, into a TH2F histogram.
+* [usrsuw2root](https://github.com/kbat/mc-tools/blob/master/mctools/fluka/usrsuw2root.py): converts RESNUCLEI results, averaged by `$FLUPRO/flutil/usrsuw`, into a TH2F histogram and TGraphError. Known bug: isomer data might not be saved in the ROOT file.
+* [ustsuw2root](https://github.com/kbat/mc-tools/blob/master/mctools/fluka/ustsuw2root.py): converts USRTRACK and USRCOLL results, averaged by `$FLUPRO/flutil/ustsuw`, into a TH1F histogram.
 * [eventdat2root](https://github.com/kbat/mc-tools/blob/master/mctools/fluka/eventdat2root.py): converts EVENTDAT results into a TTree object.
-* [detsuw2root](https://github.com/kbat/mc-tools/blob/master/mctools/fluka/detsuw2root.py): converts DETECT output into a TH1F histogram.
+* [detsuw2root](https://github.com/kbat/mc-tools/blob/master/mctools/fluka/detsuw2root.py): converts DETECT output, averaged by `$FLUPRO/flutil/detsuw`, into a TH1F histogram.
