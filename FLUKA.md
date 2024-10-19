@@ -18,8 +18,8 @@ KEY: TH1F     piFluenU;1      PIONS#pm #diamond reg 3 #diamond 1000 cm^{3} #diam
 KEY: TH1F     piFluenD;1      PIONS#pm #diamond reg 4 #diamond 1000 cm^{3} #diamond 0.001 < E < 50 GeV
 ```
 
-The histograms can be plotted and analysed with standard ROOT tools.
-[This script](https://github.com/kbat/mc-tools/blob/master/mctools/fluka/examples/exfixed.C) shows some examples how to plot these histograms.
+The histograms can be plotted and analysed with standard ROOT tools. For example, 
+[this script](https://github.com/kbat/mc-tools/blob/master/mctools/fluka/examples/exfixed.C) shows some examples how to plot these histograms. Note that it creates a PDF file with several pages of the plots.
 
 If you run multiple input files with different random seeds, `fluka2root` can average over all data by specifying the corresponding input files in the argument list:
 > fluka2root files*.inp
