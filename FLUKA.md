@@ -31,5 +31,6 @@ Internally, `fluka2root` runs the following convertes, which can technically be 
 * [usxsuw2root](https://github.com/kbat/mc-tools/blob/master/mctools/fluka/usxsuw2root.py): converts USRBDX results, averaged by `$FLUPRO/flutil/usxsuw`, into a TH2F histogram.
 * [usrsuw2root](https://github.com/kbat/mc-tools/blob/master/mctools/fluka/usrsuw2root.py): converts RESNUCLEI results, averaged by `$FLUPRO/flutil/usrsuw`, into a TH2F histogram and TGraphError. Known bug: isomer data might not be saved in the ROOT file.
 * [ustsuw2root](https://github.com/kbat/mc-tools/blob/master/mctools/fluka/ustsuw2root.py): converts USRTRACK and USRCOLL results, averaged by `$FLUPRO/flutil/ustsuw`, into a TH1F histogram.
+* [usysuw2root](https://github.com/kbat/mc-tools/blob/master/mctools/fluka/usysuw2root.py): converts USRYIELD results, averaged by `$FLUPRO/flutil/usysuw`, into a TH1F histogram.
 * [eventdat2root](https://github.com/kbat/mc-tools/blob/master/mctools/fluka/eventdat2root.py): converts EVENTDAT results into a TTree object.
 * [detsuw2root](https://github.com/kbat/mc-tools/blob/master/mctools/fluka/detsuw2root.py): converts DETECT output, averaged by `$FLUPRO/flutil/detsuw`, into a TH1F histogram.
